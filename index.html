@@ -77,6 +77,13 @@ tbody tr:nth-child(even) td{background:#f4f8fb}
 .note{color:var(--muted);font-size:14px;margin:10px 0 0;overflow-wrap:anywhere}
 .empty{background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px;text-align:center;color:var(--muted);font-weight:700}
 footer{padding:22px 16px 30px;color:#33536d;font-size:14px;text-align:center}
+@media(max-width:699px){
+  /* 手機：上方選單不固定，捲動時跟著消失，不占畫面 */
+  .bar{position:static;box-shadow:none}
+  .sizes{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:4px;scrollbar-width:none}
+  .sizes::-webkit-scrollbar{display:none}
+  .sizes button{flex:0 0 auto}
+}
 @media(max-width:480px){
   header{padding:18px 14px 16px} h1{font-size:24px} .sub{font-size:14px}
   .bar{padding:10px 12px} main{padding:4px 12px 22px}
